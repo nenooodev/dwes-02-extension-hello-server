@@ -92,3 +92,7 @@ memoria ni esas clases. Para que cualquier cliente pueda interpretar la
 respuesta, el servidor convierte el objeto a una representación neutral —JSON—
 y envía esa representación; el cliente la lee como texto, no como un `Map`
 Java.
+
+## Declaración de IA
+
+He usado IA para ayudarme con la documentación no en el código
